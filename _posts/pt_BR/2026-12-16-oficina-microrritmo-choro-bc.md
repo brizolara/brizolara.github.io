@@ -20,6 +20,8 @@ hasPDF: false
 
 Em 16 de dezembro de 2026 conduzi, com a ajuda dos colegas Denis Kazuo, Rubens Azevedo e Susi Brito, uma oficina / roda de conversa no 2º Festival de Choro de BC. Os temas que conduziram o bate papo, permeado por uma análise interativa e audição de músicas, foram microrritmo do samba e do choro e as texturas musicais.
 
+Nosso muito obrigado ao Espaço Cultural MPM pela acolhida.
+
 Abaixo o material de apoio, interativo e com vídeos. No final tem referências de livros, vídeos e álbuns.
 
 <p><a href="{{ site.baseurl }}/assets/oficinas/microrritmo-choro-bc-2026/" target="_blank" rel="noopener">Abrir o material em tela cheia</a></p>
