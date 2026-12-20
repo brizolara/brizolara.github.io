@@ -3,3 +3,6 @@
 .sass-cache
 *~
 .jekyll-cache
+_site/
+vendor/
+.bundle/

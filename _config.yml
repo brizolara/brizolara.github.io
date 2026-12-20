@@ -12,7 +12,8 @@ recent_description:
   en: "Recent"
 logo: 'assets/images/assinatura-artistica.JPG'
 favicon: 'assets/images/assinatura-artistica.JPG'
-baseurl: /brizolara.github.io
+url: "https://www.tiagobrizolara.com"
+baseurl: ""
 #theme: mediumish-theme-jekyll
 #google_analytics: 'UA-46278016-1'
 #disqus: 'demowebsite' RECEIVING TOO MUCH SPAM...
@@ -95,4 +96,4 @@ adsense-data-ad-slot: "1363087678"
 # Lazy Images ("enabled" or "disabled")
 lazyimages: "disabled"
 
-exclude: [changelog.md, LICENSE.txt, README.md, Gemfile, Gemfile.lock]
+exclude: [changelog.md, LICENSE.txt, README.md, Gemfile, Gemfile.lock, docker-compose.yml, vendor]
