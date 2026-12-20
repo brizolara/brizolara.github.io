@@ -1,0 +1,55 @@
+COMO PRÉ-VISUALIZAR O SITE COM DOCKER (Windows)
+===============================================
+
+Serve para ver o site no seu computador antes de publicar, sem instalar Ruby.
+
+1. PRÉ-REQUISITO (uma vez só)
+   - Instale o Docker Desktop: https://www.docker.com/products/docker-desktop/
+   - Abra o Docker Desktop e espere ele indicar que está rodando ("Engine running").
+
+2. ESCOLHER A VERSÃO QUE VOCÊ QUER VER
+   Abra o terminal (PowerShell) na pasta do repositório e rode:
+
+       git fetch
+       git checkout NOME-DA-BRANCH
+
+   Exemplo, para ver o post da oficina antes do merge:
+
+       git checkout post-oficina-choro
+
+   Para voltar à versão publicada:
+
+       git checkout master
+       git pull
+
+3. LIGAR O SITE
+   Na mesma pasta, rode:
+
+       docker compose up
+
+   - Na primeira vez demora alguns minutos (baixa o Ruby e instala as
+     dependências). Nas próximas vezes é bem mais rápido.
+   - Quando aparecer "Server running... press ctrl-c to stop", abra no navegador:
+
+       http://localhost:4000
+
+4. EDITAR E VER AS MUDANÇAS
+   Com o servidor ligado, ao salvar um arquivo (um post em _posts/, por exemplo)
+   o site é refeito sozinho em alguns segundos. Basta recarregar a página (F5).
+   Mudanças no _config.yml só valem depois de desligar e ligar de novo.
+
+5. DESLIGAR
+   No terminal, aperte Ctrl+C. Para remover o container:
+
+       docker compose down
+
+PROBLEMAS COMUNS
+   - "port is already allocated": outro programa está usando a porta 4000.
+     Feche-o, ou troque "4000:4000" por "4001:4000" no docker-compose.yml e
+     acesse http://localhost:4001
+   - "Cannot connect to the Docker daemon": o Docker Desktop não está aberto.
+   - Página sem estilo ou desatualizada: Ctrl+F5 no navegador.
+
+OBSERVAÇÃO
+   Nada disso publica o site. A publicação acontece sozinha quando há um push
+   (ou merge de pull request) na branch master do GitHub, em uns 2 minutos.
