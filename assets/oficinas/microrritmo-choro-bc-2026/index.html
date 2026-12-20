@@ -97,12 +97,13 @@ const D={"P":0.58837,"g0":0.6158,"layers":{"grave":{"on":[[0.0456,-1,0],[0.4292,
 const P=D.P,g0=D.g0;
 const L=[
  {k:'grave',n:'Grave (surdo / pandeiro)',c:'#c8261c',a:'perc'},
- {k:'couro',n:'Couro e tapas (2–5 kHz)',c:'#1f8a96',a:'perc'},
- {k:'plat',n:'Platinelas / chocalho (>5 kHz)',c:'#e0a800',a:'perc'},
+ {k:'couro',n:'Couro e tapas\n(2–5 kHz)',c:'#1f8a96',a:'perc'},
+ {k:'plat',n:'Platinelas /\nchocalho\n(>5 kHz)',c:'#e0a800',a:'perc'},
  {k:'baixo',n:'Baixo',c:'#6a3fb5',a:'baixo'},
- {k:'sopros',n:'Sopros (restante)',c:'#2f8f4e',a:'sopros'}];
+ {k:'sopros',n:'Sopros\n(restante)',c:'#2f8f4e',a:'sopros'}];
 const T=[{id:'perc',n:'Percussão',f:'audio/percussao.mp3',c:'#c8261c'},{id:'baixo',n:'Baixo',f:'audio/baixo.mp3',c:'#6a3fb5'},{id:'sopros',n:'Sopros (restante)',f:'audio/sopros.mp3',c:'#2f8f4e'}];
-const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const probe=document.createElement('i');probe.style.display='none';document.body.appendChild(probe);
+const css=n=>{probe.style.color='var('+n+')';return getComputedStyle(probe).color};
 const fmt=x=>x.toFixed(1).replace('.',',');
 // mixer
 const st={};T.forEach(t=>{const a=new Audio(t.f);a.preload='auto';st[t.id]={a,mute:false,solo:false,vol:1}});
@@ -124,20 +125,20 @@ document.getElementById('bars').innerHTML=[0,25,50,75,100].map(p=>`<div class="v
 document.querySelector('#tab tbody').innerHTML=L.map(l=>`<tr><td>${l.n}</td>${D.layers[l.k].st.map(s=>s?`<td>${fmt(s[1])}% <span class="${s[3]<-15?'neg':s[3]>15?'pos':''}">${s[3]>0?'+':''}${s[3]} ms</span> <span class="small">±${s[2]}</span></td>`:'<td>—</td>').join('')}</tr>`).join('');
 // drawing
 function size(c){const r=c.getBoundingClientRect(),d=devicePixelRatio||1;c.width=r.width*d;c.height=r.height*d;const x=c.getContext('2d');x.setTransform(d,0,0,d,0,0);return [x,r.width,r.height]}
-function wrap(x,s,a,y,mw){const ws=s.split(' ');let l='',yy=y;for(const w of ws){if(x.measureText(l+w).width>mw&&l){x.fillText(l,a,yy);l='';yy+=16}l+=w+' '}x.fillText(l,a,yy)}
+function wrap(x,s,a,y,mw){const out=[];for(const par of s.split('\n')){let l='';for(const w of par.split(' ')){if(x.measureText(l+w).width>mw&&l){out.push(l);l=''}l+=w+' '}out.push(l)}let yy=y-(out.length-1)*8;for(const l of out){x.fillText(l,a,yy);yy+=16}}
 const roll=document.getElementById('roll'),clock=document.getElementById('clock'),win=6;
 function drawRoll(t){const [x,w,h]=size(roll);const ink=css('--ink'),mute=css('--mute'),line=css('--line');x.clearRect(0,0,w,h);
- const lab=Math.min(150,w*0.28),pw=w-lab,top=34,lh=(h-top-10)/L.length,SPAN=5.75,X=s=>lab+s/SPAN*pw,px=X(t);
- const k0=Math.floor((0-g0)/(P/4)),k1=Math.ceil((SPAN-g0)/(P/4));
+ const lab=Math.min(115,w*0.24),pw=w-lab,top=34,lh=(h-top-10)/L.length,S0=g0-P/8,S1=g0+8*P-P/8,X=s=>lab+(s-S0)/(S1-S0)*pw,px=X(t);
+ const k0=0,k1=31;
  for(let k=k0;k<=k1;k++){const s=g0+k*P/4,xx=X(s);if(xx<lab||xx>w)continue;const beat=((k%4)+4)%4==0;x.strokeStyle=beat?mute:line;x.lineWidth=beat?1.5:1;x.beginPath();x.moveTo(xx,top-8);x.lineTo(xx,h-6);x.stroke();if(beat){x.fillStyle=mute;x.font='600 12px Inter';x.textAlign='center';x.fillText('tempo '+((((k/4)%2)+2)%2+1),xx,top-14);x.textAlign='start'}}
  x.fillStyle=mute;x.font='600 12px Inter';x.fillText('Grade reta ↓',4,top-14);
  L.forEach((l,i)=>{const y=top+lh*i+lh/2;const on=st[l.a].on;x.globalAlpha=on?1:.25;x.fillStyle=ink;x.font='600 13px Inter';wrap(x,l.n,6,y-6,lab-12);
-  for(const [s,b,sl] of D.layers[l.k].on){const xx=X(s);if(xx<lab-10||xx>w+10)continue;const gx=X(g0+(b+sl/4)*P);const near=Math.abs(s-t)<0.06;
+  for(const [s,b,sl] of D.layers[l.k].on){if(b<0||b>7)continue;const xx=X(s);if(xx<lab-10||xx>w+10)continue;const gx=X(g0+(b+sl/4)*P);const near=Math.abs(s-t)<0.06;
    x.strokeStyle=l.c;x.lineWidth=3;x.beginPath();x.moveTo(gx,y);x.lineTo(xx,y);x.stroke();
    x.fillStyle=l.c;x.beginPath();x.arc(xx,y,near?11:7,0,7);x.fill();
    x.strokeStyle=mute;x.lineWidth=1.5;x.beginPath();x.arc(gx,y,4,0,7);x.stroke()}
   x.globalAlpha=1});
- x.strokeStyle=ink;x.lineWidth=2;x.beginPath();x.moveTo(px,top-4);x.lineTo(px,h-4);x.stroke()}
+ if(px>=lab&&px<=w){x.strokeStyle=ink;x.lineWidth=2;x.beginPath();x.moveTo(px,top-4);x.lineTo(px,h-4);x.stroke()}}
 function drawClock(t){const [x,w,h]=size(clock);const ink=css('--ink'),mute=css('--mute');x.clearRect(0,0,w,h);const cx=w/2,cy=h/2,R=Math.min(w,h)/2-28;
  x.strokeStyle=mute;x.lineWidth=1;x.beginPath();x.arc(cx,cy,R,0,7);x.stroke();
  const ang=p=>-Math.PI/2+p/100*2*Math.PI;
