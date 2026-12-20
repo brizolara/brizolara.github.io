@@ -15,7 +15,7 @@ h1{font:700 clamp(28px,4.4vw,46px)/1.05 Archivo,sans-serif;margin:14px 0 10px;ma
 @media(max-width:900px){.stage{grid-template-columns:minmax(0,1fr)}}
 .card{background:var(--panel);border-radius:10px;padding:14px}
 canvas{display:block;width:100%}
-#roll{height:500px}#clock{height:320px}
+#roll{height:360px}#clock{height:320px}
 .ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 4px}
 button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
 button.alt{background:transparent;color:var(--ink)}
@@ -98,9 +98,8 @@ const P=D.P,g0=D.g0;
 const L=[
  {k:'grave',n:'Grave (surdo / pandeiro)',c:'#c8261c',a:'perc'},
  {k:'couro',n:'Couro e tapas\n(2–5 kHz)',c:'#1f8a96',a:'perc'},
- {k:'plat',n:'Platinelas /\nchocalho\n(>5 kHz)',c:'#e0a800',a:'perc'},
- {k:'baixo',n:'Baixo',c:'#6a3fb5',a:'baixo'},
- {k:'sopros',n:'Sopros\n(restante)',c:'#2f8f4e',a:'sopros'}];
+ {k:'plat',n:'Platinelas /\nchocalho\n(>5 kHz)',c:'#e0a800',a:'perc'}];
+// baixo e sopros ficam só no mixer (playback / mudo), sem desenho
 const T=[{id:'perc',n:'Percussão',f:'audio/percussao.mp3',c:'#c8261c'},{id:'baixo',n:'Baixo',f:'audio/baixo.mp3',c:'#6a3fb5'},{id:'sopros',n:'Sopros (restante)',f:'audio/sopros.mp3',c:'#2f8f4e'}];
 const probe=document.createElement('i');probe.style.display='none';document.body.appendChild(probe);
 const css=n=>{probe.style.color='var('+n+')';return getComputedStyle(probe).color};
