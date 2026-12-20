@@ -2,7 +2,7 @@
 layout: post
 title:  "Computaçao Musical - Oficina Introdutória de Pure Data"
 author: tiago
-categories: [ pure data, computação musical, desenho de áudio, educação ]
+categories: [ didático, pure data, computação musical, desenho de áudio, educação ]
 tags: [ pure data, computação musical, desenho de áudio, educação ]
 image: assets/images/capas/pd-oficina.png
 description: ""
