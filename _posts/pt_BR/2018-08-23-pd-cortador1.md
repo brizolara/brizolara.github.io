@@ -2,7 +2,7 @@
 layout: post
 title:  "Computação Musical - Instrumentalizando um Cortador de Grama - 1"
 author: tiago
-categories: [ pure data, computação musical, desenho de áudio, educação, sampler, webpd ]
+categories: [ didático, pure data, computação musical, desenho de áudio, educação, sampler, webpd ]
 tags: [ pure data, computer music, audio design, education, sampler, webpd ]
 image: assets/images/capas/pd-cortador-1.png
 description: ""
