@@ -68,5 +68,3 @@ Carol Berger (LabPresença) - creative director of the installation, photogramme
 Co-production: MAF Economia Criativa, Casarinha
 Support: Expancine Produções Artísticas
 </pre>-->
-
-<h4 id="outros">Premiere</h4>

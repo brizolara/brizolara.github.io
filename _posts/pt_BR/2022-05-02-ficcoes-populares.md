@@ -69,5 +69,3 @@ Carol Berger (LabPresença) - diretora de criação da instalação, fotogrametr
 Co-produção: MAF Economia Criativa, Casarinha
 Apoio: Expancine Produções Artísticas
 </pre>-->
-
-<h4 id="outros">Estreia</h4>
