@@ -8,6 +8,7 @@ image: assets/images/portfolio.png
 description: "Download portfolio"
 lang: en
 #permalink: en/portfolio
+published: false # removido do site
 featured: false
 hidden: false
 hasAudio: false

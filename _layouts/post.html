@@ -58,6 +58,10 @@ post_class: post-template
             <img class="featured-image img-fluid" src="{% if page.image contains "://" %}{{ page.image }}{% else %}{{ site.baseurl }}/{{ page.image }}{% endif %}" alt="{{ page.title }}">
             {% endif %}
 
+            {% if page.image_credit %}
+            <p class="text-muted text-right" style="font-size:0.8em;margin-top:4px;">{% if site.active_lang == "en" %}Photo{% else %}Foto{% endif %}: {{ page.image_credit }}</p>
+            {% endif %}
+
             {% endif %}
             <!-- End Featured Image -->
 
