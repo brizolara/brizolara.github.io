@@ -1,7 +1,9 @@
 # Site
 name: "Tiago Brizolara"
 title: "Tiago Brizolara"
-description:
+# description: texto único usado no preview de links (WhatsApp, redes, Google) quando a página não tem a sua própria
+description: "Ficção de Música Popular e além"
+description_i18n:
   pt_BR: "Ficção de Música Popular e além"
   en: "Fiction of Popular Music, Creative Computing, Research"
 featured_description:
