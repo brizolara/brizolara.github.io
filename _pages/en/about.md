@@ -7,7 +7,7 @@ comments: true
 ---
 
 <div class="row justify-content-between">
-<div class="col-md-8 pr-5">
+<div class="col-md-8 pr-5" markdown="1">
 
 Tiago is a composer and technologist, ranging from a long and solid career in Choro and Brazilian **popular music** festivals to the creation of **new interfaces for musical, bodily and visual expression**. Ficções Populares (Popular Fictions) sums up his work well: the original show, based on Brazilian and Southern Cone music and crossed by electroacoustic technologies, augmented dance and his own interactive visuals, toured Florianópolis, Itajaí and Balneário Camboriú and placed 5th in the open competition for the South region in Funarte Pixinguinha 2024.
 

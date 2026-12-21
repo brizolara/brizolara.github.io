@@ -7,7 +7,7 @@ comments: true
 ---
 
 <div class="row justify-content-between">
-<div class="col-md-8 pr-5">
+<div class="col-md-8 pr-5" markdown="1">
 
 Tiago é compositor e tecnologista, desde uma atuação longa e sólida no Choro e nos festivais de **música popular** brasileira até a criação de **novas interfaces para expressão musical, corporal e visual**. Ficções Populares sintetiza bem a produção do autor - o show autoral baseado na música brasileira e do conesul com atravessamentos tecnológicos eletroacústicos, de dança aumentada e visuais também autorais e interativos, passou por Florianópolis, Itajaí e Balneário Camboriú e ficou em 5o lugar na ampla concorrência da região Sul no Funarte Pixinguinha 2024.
 
