@@ -9,7 +9,7 @@ lang: pt_BR
 featured: true
 hidden: false
 hasAudio: false
-hasVideo: false
+hasVideo: true
 hasPaper: false
 hasScore: false
 hasInteractivity: false
@@ -20,6 +20,11 @@ hasPDF: false
 Estrear minha música como violeiro, ficar em 2º lugar num festival da pesada, ganhar Melhor Arranjo… Tudo com uma música, *Tímidas Palavras*, que passou décadas sem nunca ter ido a festivais.
 
 A deusa arte não exigiu pouco: no violão 7 cordas, [Rodrigo Erbs](https://www.instagram.com/rodrigoerbs/) (não teria sido possível sem teu respeito ao som e excelência que pouquíssimos alcançam!), e [Sahra Stamm](https://www.instagram.com/sahra_stamm/), que se apossou da música e entregou uma performance impecável, ganhando nada menos que Artista Revelação. Foi uma pedrada, aconteceu mágica no palco e com o público!
+
+Rodrigo Erbs postou o vídeo completo no YouTube. Aproveite e siga a ele e a mim por lá.
+<p><div style="text-align:center;">
+<iframe width="560" height="315" src="https://www.youtube.com/watch?v=L_Rv8tFc6qw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div></p>
 
 O Festival da Canção de Balneário Camboriú, no Teatro Municipal Bruno Nitz, está sempre impecável e cada vez mais acirrado. Parabéns à [Fundação Cultural de Balneário Camboriú](https://www.instagram.com/culturabc/)! Orgulho ter isso na nossa casa! Viva a arte, a cultura, o Brasil!
 

@@ -18,8 +18,6 @@ hasSourceCode: false
 hasPDF: false
 ---
 
-## The VR film Toré Virtual
-
 Many cultural manifestations of originary peoples inside northeastern Brazil are named Toré. This project, the Toré Virtual, is developing a VR film of the Toré of the Fulni-Ô people (located in Águas Belas, Pernambuco State), in the form of a transfigured documentation of a Toré performed by a group of young people.
 
 Toré Virtual is being produced by <a href="https://www.labpresenca.com.br">LabPresença</a> and <a href="https://www.instagram.com/coletivofulniodecinema">Coletivo de Cinema Indígena Fulni-Ô</a>, via the Funarte Retomada 2023 public prize, funded by Fundação Nacional das Artes, from the brazilian Ministry of Culture.
