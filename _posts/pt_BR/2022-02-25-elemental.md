@@ -5,6 +5,7 @@ author: tiago
 categories: [ NIME, composição, DMI, desenho de áudio, música computacional, pure data, myo, dança ]
 tags: [ nime, composicao, dmi, artecontemporanea, multidisciplinar, desenhodeaudio, audiodesign, musicacomputacional, puredata, myo, performance, somarumor, musicaeletroacustica, danca ]
 image: assets/images/capas/elemental-foto.jpg
+image_credit: Josiane Suelos
 lang: pt_BR
 #permalink: pt_BR/elemental
 featured: true

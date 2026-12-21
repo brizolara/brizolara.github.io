@@ -8,6 +8,7 @@ image: assets/images/portfolio.png
 description: "Baixar portfolio"
 lang: pt_BR
 #permalink: pt_BR/portfolio
+published: false # removido do site
 featured: false
 hidden: false
 hasAudio: false
