@@ -785,7 +785,8 @@ iframe {
         margin-bottom: -50px;
         margin-top: 3rem;
         padding: 0;
-        height: 350px;
+        /* altura mínima em vez de fixa: com muitas categorias a lista vazava para cima e cobria a paginação */
+        min-height: 350px;
         border-radius: 0;
         background-image: url(../images/BG-milonga-do-quem-dera.jpg);
         background-size: cover;
@@ -798,6 +799,15 @@ iframe {
 
     .jumbotron.fortags .row {
         margin: 0;
+    }
+
+    .jumbotron.fortags > .d-md-flex {
+        min-height: 350px;
+    }
+
+    .jumbotron.fortags .col-md-4.transpdark {
+        align-self: stretch !important;
+        height: auto !important;
     }
 }
 
