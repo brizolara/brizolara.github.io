@@ -227,12 +227,14 @@ ga('send', 'pageview');
 
 <!-- Site Title
 ================================================== -->
+{% unless page.hide_site_heading %}
 <div class="mainheading">
     <h1 class="sitetitle">{{ site.name }}</h1>
     <p class="lead">
         {{ site.description[site.active_lang] }}
     </p>
 </div>
+{% endunless %}
 
 <!-- Content
 ================================================== -->
@@ -263,6 +265,7 @@ ga('send', 'pageview');
 
 <!-- Categories Jumbotron
 ================================================== -->
+{% unless page.hide_site_heading %}
 <div class="jumbotron fortags">
 	<div class="d-md-flex h-100">
 		<div class="col-md-4 transpdark align-self-center text-center h-100">
@@ -285,6 +288,7 @@ ga('send', 'pageview');
 		</div>
 	</div>
 </div>
+{% endunless %}
 
 <!-- Begin Footer
 ================================================== -->

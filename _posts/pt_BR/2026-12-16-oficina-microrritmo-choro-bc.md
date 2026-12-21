@@ -26,7 +26,7 @@ Abaixo o material de apoio, interativo e com vídeos. No final tem referências 
 
 <p><a href="{{ site.baseurl }}/assets/oficinas/microrritmo-choro-bc-2026/" target="_blank" rel="noopener">Abrir o material em tela cheia</a></p>
 
-<iframe id="oficina-frame" src="{{ site.baseurl }}/assets/oficinas/microrritmo-choro-bc-2026/" title="Material de apoio: microrritmo" style="width:100%;height:2400px;border:0;" loading="lazy" allowfullscreen></iframe>
+<iframe id="oficina-frame" src="{{ site.baseurl }}/assets/oficinas/microrritmo-choro-bc-2026/material.html" title="Material de apoio: microrritmo" style="width:100%;height:2400px;border:0;" loading="lazy" allowfullscreen></iframe>
 <script>
 (function(){
   var f=document.getElementById('oficina-frame');
